@@ -1,6 +1,6 @@
 import { key, recent, compareInventory, readAnalysis, saveAnalysis } from './history.js';
 import { discover, importFiles, scan, load, clearCache, missingChars, mapChar } from './fonts.js?v=34';
-import { STRINGS } from './i18n.js?v=34';
+import { STRINGS } from './i18n.js?v=36';
 
 const $ = (id) => document.getElementById(id);
 const $$ = (q) => document.querySelectorAll(q);
@@ -583,7 +583,7 @@ function translate() {
   const root = document.documentElement;
   root.lang = settings.ui;
   root.dir = settings.ui === 'ar' ? 'rtl' : 'ltr';
-  document.title = settings.ui === 'ar' ? 'حرف | معاينة الخطوط العربية ومقارنتها على جهازك' : 'HARF — preview the fonts on your device';
+  document.title = settings.ui === 'ar' ? 'حرفنة | معاينة الخطوط العربية ومقارنتها على جهازك' : 'HARFANA — preview the fonts on your device';
   $$('[data-i18n]').forEach((n) => { n.textContent = t(n.dataset.i18n); });
   $$('[data-i18n-ph]').forEach((n) => { n.placeholder = t(n.dataset.i18nPh); });
   $$('[data-i18n-label]').forEach((n) => { n.setAttribute('aria-label', t(n.dataset.i18nLabel)); n.title = t(n.dataset.i18nLabel); });
